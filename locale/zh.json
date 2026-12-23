@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "自动进展日志",
+    "description": "聚合多个 Git 仓库提交记录与 DeepSeek Harness 会话活动（兼容 .jsonl 与级联多帧 .jsonl.zstd），按工作区聚类生成结构化日报或周报，支持直接落盘为 Markdown 文件。"
+  }
+}

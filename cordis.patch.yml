@@ -1,0 +1,12 @@
+# DeepSeek Harness bundle patch for dsh-worklog-auto
+# 纯后端自动进展日志插件：聚合多仓库 Git 提交与 DSH 会话活动，生成结构化日报/周报
+- insert:
+    - id: worklog-auto
+      name: dsh-worklog-auto
+      config:
+        defaultDays: 7
+        autoDiscoverFromSessions: true
+        includeUncommitted: false
+        maxCommitsPerRepo: 80
+        maxSessions: 80
+        repos: []

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto worklog",
+    "description": "Aggregates multi-repo Git commits and DeepSeek Harness session activity (.jsonl and multi-frame .jsonl.zstd) into workspace-clustered daily or weekly Markdown reports."
+  }
+}
